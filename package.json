@@ -31,5 +31,8 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "globals": "^17.14.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
   }
 }
